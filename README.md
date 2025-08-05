@@ -46,9 +46,7 @@ DATABASE_URL=
 
 LOG_LEVEL=info
 
-# Rate Limiting
-RATE_LIMIT_WINDOW_MS=60000
-RATE_LIMIT_MAX_REQUESTS=100
+
 
  #Redis (for job queue)
 REDIS_HOST=upstash.io
