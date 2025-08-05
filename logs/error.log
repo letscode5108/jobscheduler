@@ -1,0 +1,1 @@
+{"level":"error","message":"Job not found","service":"job-scheduler","stack":"Error: Job not found\n    at JobService.getJobById (E:\\jobscheduler\\src\\services\\JobService.js:17:13)\n    at async JobController.getJobById (E:\\jobscheduler\\src\\controllers\\JobController.js:38:19)","timestamp":"2025-08-05 23:58:22"}
